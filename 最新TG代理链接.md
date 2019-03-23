@@ -1,4 +1,4 @@
-G代理链接：https://t.me/proxy?server=185.201.226.108&port=5555&secret=dd97979b4fbafba1c9b54c1d137ef1723a
+TG代理链接：https://t.me/proxy?server=185.201.226.108&port=5555&secret=dd97979b4fbafba1c9b54c1d137ef1723a
 
 操作步骤如下
 

@@ -1,4 +1,4 @@
-tg://proxy?server=185.201.226.108&port=5555&secret=dd97979b4fbafba1c9b54c1d137ef1723a
+TG代理链接：tg://proxy?server=185.201.226.108&port=5555&secret=dd97979b4fbafba1c9b54c1d137ef1723a
 
 操作步骤如下
 
@@ -9,6 +9,8 @@ tg://proxy?server=185.201.226.108&port=5555&secret=dd97979b4fbafba1c9b54c1d137ef
 3：随便找个好友把链接发给他
 
 4：点击链接后再点连接加代理即可
+
+***
 
 
 最后更新日期：2019.3.23

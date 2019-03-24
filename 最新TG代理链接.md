@@ -1,4 +1,4 @@
-TG代理链接：https://t.me/proxy?server=185.201.226.108&port=5555&secret=dd97979b4fbafba1c9b54c1d137ef1723a
+TG代理链接：https://t.me/proxy?server=185.201.226.108&port=5678&secret=dd97979b4fbafba1c9b54c1d137ef1723a
 
 操作步骤如下
 
@@ -10,9 +10,9 @@ TG代理链接：https://t.me/proxy?server=185.201.226.108&port=5555&secret=dd97
 
 4：点击链接后再点连接加代理即可
 
-最后更新日期：2019.3.23/14:47
+最后更新日期：2019.3.24/09:50
 
-上次更新日期：2019.3.23/14:30
+上次更新日期：2019.3.23/14:47
 
 ***
 

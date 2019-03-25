@@ -40,14 +40,16 @@ Telegram注册教程   地址: 185.201.226.108   端口: 5678    密匙: dd97979
 操作步骤如下
 
 1：安卓Telegram下载地址：https://www.lanzous.com/i3jr5wb
-   安卓注册教程下载地址：https://www.lanzous.com/i3jr9ad
 
 2：苹果Telegram下载地址：应用商店直接搜索Telegram下载
-   苹果注册教程下载地址：https://www.lanzous.com/i3jrblg
 
-3：注册完成后看上面的【TG通知群链接】
+3：使用教程下载地址：https://www.lanzous.com/i3jrg7c
 
+4：注册完成后看上面的【TG通知群链接】教程
 
+最后更新日期：2019.3.25/16:00
+
+上次更新日期：2019.3.25/16:00
 
 
 

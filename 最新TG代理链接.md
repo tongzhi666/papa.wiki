@@ -1,4 +1,4 @@
-TG代理链接：https://t.me/proxy?server=185.201.226.108&port=5678&secret=dd97979b4fbafba1c9b54c1d137ef1723a
+TG代理链接：https://t.me/proxy?server=185.201.226.108&port=10234&secret=dd97979b4fbafba1c9b54c1d137ef1723a
 
 操作步骤如下
 
@@ -35,7 +35,7 @@ TG通知群链接：https://t.me/papa7
 
 ***
 
-Telegram注册教程   地址: 185.201.226.108   端口: 5678    密匙: dd97979b4fbafba1c9b54c1d137ef1723a
+Telegram注册教程   地址: 185.201.226.108   端口: 10234    密匙: dd97979b4fbafba1c9b54c1d137ef1723a
 
 操作步骤如下
 
